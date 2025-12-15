@@ -1,0 +1,119 @@
+body {
+    font-family: "Microsoft JhengHei", Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 600px; /* 手機版寬度限制 */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 { text-align: center; color: #333; margin-bottom: 30px; }
+
+/* 選單按鈕樣式 */
+.menu-btn {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    margin: 12px 0;
+    font-size: 1.1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.menu-btn:hover { background-color: #0056b3; }
+
+/* 題目區樣式 */
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.question-box {
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-weight: bold;
+    color: #222;
+}
+
+/* 選項按鈕樣式 */
+.option-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    text-align: left;
+    background: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #444;
+    transition: all 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+    background-color: #f8f9fa;
+    border-color: #bbb;
+}
+
+/* 正確答案 - 綠色 */
+.option-btn.correct {
+    background-color: #d4edda !important;
+    border-color: #28a745 !important;
+    color: #155724 !important;
+}
+
+/* 錯誤答案 - 紅色 */
+.option-btn.wrong {
+    background-color: #f8d7da !important;
+    border-color: #dc3545 !important;
+    color: #721c24 !important;
+}
+
+/* 下一題控制區 */
+#control-area {
+    margin-top: 25px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.nav-buttons button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#next-btn { background-color: #28a745; color: white; }
+#next-btn:hover { background-color: #218838; }
+
+#back-btn { background-color: #6c757d; color: white; }
+#back-btn:hover { background-color: #5a6268; }

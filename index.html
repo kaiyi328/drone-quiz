@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>無人機法規線上測驗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="menu-screen">
+            <h1>遙控無人機學科測驗</h1>
+            <p>請選擇測驗章節</p>
+            <div class="menu-buttons">
+                <button class="menu-btn" onclick="startQuiz('chapter1')">第一章 民用航空法及相關法規</button>
+                <button class="menu-btn" onclick="startQuiz('chapter2')">第二章 基礎飛行原理</button>
+                <button class="menu-btn" onclick="startQuiz('chapter3')">第三章 氣象</button>
+                <button class="menu-btn" onclick="startQuiz('chapter4')">第四章 緊急處置與飛行決策</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" style="display: none;">
+            <div class="header">
+                <span id="chapter-title">章節名稱</span>
+                <span id="progress">剩餘題數: 0</span>
+            </div>
+            
+            <div class="question-box">
+                <h2 id="question-text">題目載入中...</h2>
+            </div>
+
+            <div id="options-container">
+                </div>
+
+            <div id="control-area" style="display: none;">
+                <div id="feedback-msg"></div>
+                <div class="nav-buttons">
+                    <button id="next-btn" onclick="nextQuestion()">下一題</button>
+                    <button id="back-btn" onclick="showMenu()">回到類題選單</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
